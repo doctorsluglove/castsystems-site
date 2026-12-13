@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /dl/
+Disallow: /fieldcheck/
+Sitemap: https://castsystems.com.au/sitemap.xml
