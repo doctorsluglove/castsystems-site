@@ -76,16 +76,6 @@ section{padding:clamp(56px,8vw,96px) 0}
 .plan h3{font-size:26px;font-weight:900;margin:4px 0}
 .plan .who{color:var(--mut);margin:0 0 14px}
 .plan .p{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
-.pricing{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));margin-top:36px}
-.pricing h3{font-size:20px;margin:0 0 10px}
-.pt{width:100%;border-collapse:collapse;font-size:16px}
-.pt th{text-align:left;color:var(--mut);font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.05em;padding:6px 0;border-bottom:2px solid var(--or)}
-.pt td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
-.pt td:last-child,.pt th:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:16px}
-.pt td.c,.pt th.c{text-align:center;font-weight:600}
-.value{margin-top:32px;padding:24px 26px;border-left:4px solid var(--or);background:var(--soft);border-radius:6px}
-.value h3{font-size:22px;margin:0 0 14px}
-.value ul.t{margin:0}
 .fine{color:var(--mut);font-size:14px;margin:18px 0 0;max-width:90ch}
 ul.t{list-style:none;padding:0;margin:0 0 16px}
 ul.t li{padding-left:22px;position:relative;margin-bottom:8px}
@@ -109,34 +99,44 @@ ul.t li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:1
 .form{background:#343940;padding:22px;border-radius:6px}.form label{color:#fff}.contact .form input,.contact .form textarea{border-color:#59616c;background:#2B2F36;color:#fff}.form textarea{padding:10px 12px;resize:vertical}.form .wide{grid-column:1/-1}.form .msg{grid-column:1/-1;margin:0;color:#ffb48a;font-weight:600}
 .contact .big{font-size:clamp(22px,2.6vw,30px);font-weight:700;line-height:1.5}
 .contact .big a{text-decoration:none}
-.gate{background:var(--soft);padding:clamp(20px,3vw,32px);border-left:5px solid var(--or);margin-top:8px}
 #gate,.form{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));align-items:end}
 #gate label,.form label{display:grid;gap:4px;font-weight:600;font-size:15px}
 #gate input,.form input,.form textarea{font:inherit;font-size:16px;min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
 #gate input:focus-visible,.form input:focus-visible,.form textarea:focus-visible{outline:3px solid var(--or);outline-offset:1px}
 #gate .hp,.form .hp{position:absolute;left:-9999px}
-#gate-msg{grid-column:1/-1;margin:0;color:light-dark(#b23a2b,#ff9b85);font-weight:600}
-.gate .btn:focus-visible{outline-color:var(--ink)}
 .req{color:var(--or)}.privacy{grid-column:1/-1;margin:0;font-size:14px;color:var(--mut)}.dark .privacy{color:#9AA3AD}
 .legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px;font-size:15px;color:#d6dae0}.legend i{display:inline-block;width:14px;height:14px;vertical-align:-2px;background:var(--or)}.legend span{display:inline-flex;align-items:center;gap:8px}.legend svg{width:auto!important;display:inline!important}.legend .cov{opacity:.4}
 footer{background:#1d2025;color:#9AA3AD;font-size:14px;padding:28px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.navbtn{background:var(--or);color:#fff!important;padding:8px 14px!important;border-radius:4px}
+.eyebrow{color:var(--or);font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.trust{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;color:#d6dae0}
+.trust li{padding-left:18px;position:relative}.trust li::before{content:"";position:absolute;left:0;top:.45em;width:9px;height:9px;background:var(--or)}
+.why{display:grid;gap:32px 40px;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));margin-top:12px}
+.why h3{font-size:22px}.card small{display:block;font-size:14px;margin-top:8px;color:var(--mut)}
+.ready{margin:36px 0 0;padding:18px 22px;background:var(--soft);border-left:5px solid var(--or);color:var(--mut)}.ready b{color:var(--ink)}
+.ways{display:grid;gap:24px 36px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));margin:40px 0 8px;padding-top:28px;border-top:1px solid var(--line)}
+.ways p{margin:0;color:var(--mut)}
+.brands{color:var(--mut);margin:20px 0 0;max-width:90ch}.brands b{color:var(--ink)}.brands .tm{display:block;font-size:13px;margin-top:4px}
+.form .tick{display:flex;align-items:center;gap:10px;font-weight:600}.form .tick input{min-height:0;width:20px;height:20px;accent-color:var(--or)}
+.stick{display:none}
+@media(max-width:700px){.stick{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:6;justify-content:center;align-items:center;min-height:52px;background:var(--or);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.35)}footer{padding-bottom:84px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
  <a href="#top" aria-label="CAST Systems home"><img src="img/cast-systems-reversed.svg" alt="CAST Systems"></a>
- <nav><a href="#services">Services</a><a href="#support">Support</a><a href="#records">Records</a><a href="#report">Sample report</a><a href="#contact">Contact</a></nav>
+ <nav><a href="#why">Why us</a><a href="#services">Services</a><a href="#report">Sample report</a><a class="navbtn" href="#contact">Free system check</a></nav>
 </div></header>
 
 <main id="top">
 <div class="hero"><div class="wrap">
  <div>
-  <h1>Commercial security systems, kept working and on record<span class="sq"></span></h1>
-  <p>Access control, alarms, CCTV and intercoms installed, repaired and looked after for businesses across Melbourne: offices, shops, warehouses, factories and everything in between.</p>
-  <div class="ctas"><a class="btn" href="#check">Book a free system check</a><a class="btn ghost" href="#contact">Request a quote</a></div>
-  <small>Prefer a phone call? Leave your number in the form and we'll call you back.</small>
-  <small>Licensed security installer and adviser, Victoria. The technician who quotes your job does the work.</small>
+  <div class="eyebrow">Commercial security systems · Melbourne</div>
+  <h1>Security systems that work on the day you need <span style="white-space:nowrap">them<span class="sq"></span></span></h1>
+  <p>Access control, alarms, CCTV and intercoms, kept working and on record. We take over the system you already have, find the faults before an incident does, and give you the paperwork to prove it.</p>
+  <div class="ctas"><a class="btn" href="#contact">Book a free system check</a><a class="btn ghost" href="#report">See a sample report</a></div>
+  <ul class="trust"><li>Licensed in Victoria</li><li>Takeovers of any brand</li><li>Your passwords stay yours</li><li>Reply within one business day</li></ul>
  </div>
  <div>
  <!--plan-->
@@ -163,131 +163,79 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
  </div>
 </div></div>
 
-<section id="services" style="padding-bottom:40px"><div class="wrap">
- <h2>What we do<span class="sq"></span></h2>
- <p class="lead">Most businesses run on security systems nobody looks at until the day they're needed: a door that won't release, a camera that stopped recording months ago, footage with the wrong time on it.</p>
- <div class="grid">
-  <div class="card"><h3>Access control</h3><p>Doors, gates, card and fob readers, boom gates and lifts. Staff and contractor cards added and removed properly, with door reports when you need them.</p></div>
-  <div class="card"><h3>Intruder alarms</h3><p>Detectors, sirens, duress and break-glass buttons, and arming areas set up to match how the site works: shopfronts, dock doors, after-hours areas.</p></div>
-  <div class="card"><h3>CCTV and surveillance</h3><p>Camera design and placement, recording servers, archive storage, remote viewing, and footage exports for police and insurers.</p></div>
-  <div class="card"><h3>Intercoms, entry and networks</h3><p>Gate and door intercoms with remote door release, plus the network, switches and cabling the security system runs on.</p></div>
- </div>
-</div></section>
-
-<section class="sectors"><div class="wrap">
- <h3>Who we work with</h3>
- <ul><li>Offices and corporate</li><li>Retail and hospitality</li><li>Warehousing and logistics</li><li>Industrial and manufacturing</li><li>Cold storage and food</li><li>24/7 gyms and fitness centres</li><li>Medical and childcare</li><li>Schools and community</li><li>Strata and multi-tenancy</li></ul>
- <p>One point of contact from the first quote to handover, and for every service visit after.</p>
- <h3 style="margin-top:28px">Brands we work with</h3>
- <ul><li>Inner Range</li><li>Tecom</li><li>Gallagher</li><li>Bosch</li><li>ICT Protege</li><li>Nx Witness</li><li>UniFi</li><li>Milestone</li><li>Hikvision</li><li class="more">and many more</li></ul>
- <p>Not tied to one brand. We look after whatever brand is installed, and we can install any system you choose. <span class="tm">Brand names are trademarks of their owners and are listed to show the equipment we work on, not a partnership.</span></p>
-</div></section>
-
-<section class="soft"><div class="wrap">
+<section class="soft" id="finds"><div class="wrap">
  <h2>What we find on sites like yours<span class="sq"></span></h2>
  <p class="lead">None of these show on the screen in the office. All of them matter on the day footage is needed for police or an insurer.</p>
  <div class="finds">
-  <div><b>Cameras not recording</b><span>Online and showing a picture, but no licence or a full drive, so nothing is saved.</span></div>
-  <div><b>Wrong time on footage</b><span>Clocks out by minutes or an hour, so exported footage doesn't match the incident.</span></div>
-  <div><b>Short retention</b><span>Two weeks of footage when the site needs six. Often fixed with storage and settings, not new cameras.</span></div>
-  <div><b>Silent alarm faults</b><span>Modules dropping offline, flat sensor batteries, alarms that report nowhere.</span></div>
+  <div><b>Cameras not recording</b><span>Online and showing a picture, but a full drive or expired licence means nothing is saved.</span></div>
+  <div><b>Wrong time on footage</b><span>Clocks out by minutes or an hour, so exported footage doesn't line up with the incident.</span></div>
+  <div><b>Short retention</b><span>Two weeks of footage when the site needs a month or more. Often fixed with storage and settings, not new cameras.</span></div>
+  <div><b>Silent alarm faults</b><span>Modules offline, flat sensor batteries, alarms that report to nobody.</span></div>
  </div>
 </div></section>
 
-<section id="support"><div class="wrap">
- <h2>Repairs and support<span class="sq"></span></h2>
- <p class="lead">Start with break-fix. Move to a plan any time. Clear prices, per site, and no surprises: <a href="#report">get the price guide</a>.</p>
- <div class="plans">
-  <div class="plan"><div class="k">No contract</div><h3>Break-fix</h3><p class="who">Get in touch when something stops working.</p>
-   <ul class="t"><li>Phone, text or email support in business hours. Customers get a direct number</li><li>Remote check first where the system allows, so many faults are fixed without a visit</li><li>On site when needed</li><li>A written job report every time</li></ul>
-   <div class="p"><b>Hourly rate plus parts.</b> Quoted before work starts.</div></div>
-  <div class="plan hi"><div class="k">Recommended</div><h3>Service plan</h3><p class="who">A fixed monthly fee. We watch your system around the clock and fix faults before you need the footage.</p>
-   <ul class="t"><li><b>Checked automatically every hour, day and night</b>, where the system supports secure remote access and you approve it. We get a push notification when a camera, recorder, door controller or alarm module drops offline or recording stops</li><li>Remote fixes included, often before anyone on site notices</li><li>Two service visits a year: lens cleaning, battery, door and alarm tests, recording and retention checks</li><li>A one-page health summary every month</li><li>Firmware and licence renewals kept on track, and site records kept current</li><li>Your faults go to the front of the queue</li><li>On-site fault hours included every year, then 10% off the standard rate</li></ul>
-   <div class="p"><b>Fixed monthly fee per site</b>, priced by the number of cameras.</div></div>
-  <div class="plan"><div class="k">After-hours cover</div><h3>On-call plan</h3><p class="who">Everything in the service plan, plus after-hours cover.</p>
-   <ul class="t"><li>A direct after-hours number for urgent faults</li><li>Phone help first, at no extra charge. Many faults are sorted on the call or remotely</li><li>If it can't wait until morning, we come out. After-hours visits are charged at call-out rates</li><li>For doors, gates and cameras that can't wait until Monday</li></ul>
-   <div class="p"><b>Monthly add-on</b>, with a lower rate for each extra site. After-hours visits at call-out rates.</div></div>
+<section id="why"><div class="wrap">
+ <h2>Built for facility managers<span class="sq"></span></h2>
+ <p class="lead">You don't need another contractor who turns up when called. You need one who knows the site, finds faults first and leaves a record you can hand to an auditor, an insurer or your boss.</p>
+ <div class="why">
+  <div class="card"><h3>We take over what you've got</h3><p>Inherited a system nobody documented, with lost passwords and a previous installer who's gone quiet? We take it over as it is, whatever the brand, map it, and fix what matters. No rip-and-replace unless it's genuinely needed.</p></div>
+  <div class="card"><h3>Faults found before you find them</h3><p>On a service plan, automatic checks run every hour, day and night. If a camera stops recording, a drive starts failing or an alarm module drops offline, we know and start fixing it, often before anyone on site notices.<small>Needs a system that supports secure remote access, and your approval. You can switch the link off any time.</small></p></div>
+  <div class="card"><h3>Your system, your records</h3><p>Admin passwords and software licences stay in your name. You get an equipment register, floor plans, settings backups and a written report after every visit. Ask for a copy any time, and if you ever change contractors you get a full handover pack.</p></div>
+  <div class="card"><h3>One contractor, one technician</h3><p>Access control, alarms, CCTV, intercoms and the network they run on, from one person who quotes the job, does the work and answers when you call. No subcontractors, no call centre, no finger-pointing between trades.</p></div>
  </div>
- <div class="pg"><div><h3>Want the prices?</h3><p>What your monthly fee pays for, plan prices by site size, add-ons, labour rates and multi-site discounts are all in our price guide. Leave your details to get it.</p></div><a class="btn" href="#report">Get the price guide</a></div>
- <p class="fine">12-month agreement, billed monthly. Included fault hours are for business-hours repairs on site. Parts are extra. Hourly checks need your approval and a system that supports secure remote access. We confirm this at the free system check and set up the secure connection at the start.</p>
- <div class="two" style="margin-top:44px">
-  <div><h3>Installs and upgrades</h3><p style="color:var(--mut);margin:0">New cameras, extra doors, more storage, replacing an old recorder, or a full new system. Every job comes with a fixed, itemised quote, a tidy and labelled install, and handover records of what was installed, where, and how it's set up.</p></div>
-  <div><h3>Back-to-base monitoring</h3><p style="color:var(--mut);margin:0">We don't run a control room. We connect your alarm to a licensed monitoring centre that watches it around the clock, and we keep that link tested.</p></div>
- </div>
+ <p class="ready"><b>Ready for your contractor system.</b> Site-specific safe work method statements and risk assessments, inductions, and registration on your contractor portal (Cm3, Rapid Global, LinkSafe and others) before we start.</p>
 </div></section>
 
-<section id="records" class="soft"><div class="wrap">
- <h2>Your site, on record<span class="sq"></span></h2>
- <p class="lead">Ask most sites how many cameras they have, which ones record and how old the alarm batteries are, and nobody's sure. We keep a full record of every site we look after and update it after every visit.</p>
- <div class="two">
-  <div class="recs">
-   <div><b>Equipment register</b><span>Every camera, panel, reader, module and recorder: location, model, serial, network address, firmware and install date.</span></div>
-   <div><b>Site maps</b><span>Floor plans showing each camera, reader and enclosure.</span></div>
-   <div><b>Configuration backups</b><span>A copy of the settings after every change, so a failed panel or server is rebuilt fast.</span></div>
-   <div><b>Due dates</b><span>Battery tests, software licences, firmware updates and warranties.</span></div>
-   <div><b>Service history</b><span>Every visit, fault and repair, with its report.</span></div>
-   <div><b>Logins</b><span>Held in an encrypted password vault, never on paper or in email.</span></div>
-  </div>
-  <div>
-   <h3>Watched around the clock</h3>
-   <p style="color:var(--mut)">With your approval, a secure maintenance link lets us check the system without coming to site. On a service plan, automatic checks run every hour, day and night, and send us a push notification for the faults that usually go unnoticed:</p>
-   <ul class="t"><li>Cameras offline or not recording</li><li>Gaps in recordings, and drives filling or failing</li><li>Alarm and door modules dropping offline</li><li>Camera clocks drifting</li></ul>
-   <p style="color:var(--mut)">The link is private to your site, used only for maintenance, and you can switch it off at any time.</p>
-   <div class="note"><b>Your records belong to you.</b> Ask for a copy any time, and if you ever change providers you get a full handover pack.</div>
-  </div>
+<section id="services" class="soft"><div class="wrap">
+ <h2>What we do<span class="sq"></span></h2>
+ <div class="grid">
+  <div class="card"><h3>Access control</h3><p>Doors, gates, card and fob readers, boom gates and lifts. Cards added and removed properly, with door reports when you need them.</p></div>
+  <div class="card"><h3>Intruder alarms</h3><p>Detectors, sirens, duress and break-glass buttons, with arming areas that match how the site works. We connect to a licensed monitoring centre and keep that link tested.</p></div>
+  <div class="card"><h3>CCTV</h3><p>Camera placement, recorders, storage, remote viewing, and footage exports for police and insurers.</p></div>
+  <div class="card"><h3>Intercoms and networks</h3><p>Gate and door intercoms with remote release, plus the network and cabling the security system runs on.</p></div>
  </div>
+ <div class="ways">
+  <div><h3>Installs and upgrades</h3><p>Extra cameras or doors, more storage, a replacement recorder, or a full new system. A fixed, itemised quote, a tidy labelled install and full handover records.</p></div>
+  <div><h3>Repairs</h3><p>Call us when something stops working. We check remotely first where we can, then come to site. A written report every time.</p></div>
+  <div><h3>Service plans</h3><p>Hourly checks, two maintenance visits a year, a monthly health summary and priority repairs. After-hours cover available.</p></div>
+ </div>
+ <p class="brands"><b>Open systems, any brand.</b> We work on Inner Range, Tecom, Gallagher, Bosch, ICT Protege, Milestone, Nx Witness, Hikvision, UniFi and more, and install whichever system suits the site.<span class="tm">Brand names are trademarks of their owners, listed to show the equipment we work on, not a partnership.</span></p>
+ <p class="brands"><b>Pricing.</b> Every site is different, so we price after a free system check: a fixed, itemised quote for installs, and one fixed monthly fee per site for a service plan.</p>
 </div></section>
 
 <section id="report"><div class="wrap">
- <h2>A report after every visit<span class="sq"></span></h2>
- <p class="lead">You shouldn't have to take a technician's word for it. After every service or repair visit you get a written report: what's installed, what was found, what was fixed, and what's recommended next, in plain English and in priority order.</p>
+ <h2>See what you'd get<span class="sq"></span></h2>
+ <p class="lead">Pages from a sample site report. The site, people and figures are made up.</p>
  <div class="thumbs">
-  <figure><img loading="lazy" src="img/report-cover.jpg" alt="Sample report cover page"><figcaption><b>Cover.</b> Your site, the date and the scope.</figcaption></figure>
-  <figure><img loading="lazy" src="img/report-summary.jpg" alt="Sample report summary page"><figcaption><b>Summary.</b> System health and key findings on one page.</figcaption></figure>
-  <figure><img loading="lazy" src="img/report-access.jpg" alt="Sample report access control page"><figcaption><b>System detail.</b> What's installed and how it connects.</figcaption></figure>
-  <figure><img loading="lazy" src="img/report-recs.jpg" alt="Sample report recommendations page"><figcaption><b>Recommendations.</b> In priority order, with likely cost.</figcaption></figure>
+  <figure><img loading="lazy" src="img/report-cover.jpg" alt="Sample report cover page"><figcaption><b>Cover.</b> Site, date and scope.</figcaption></figure>
+  <figure><img loading="lazy" src="img/report-summary.jpg" alt="Sample report summary page"><figcaption><b>Summary.</b> System health on one page.</figcaption></figure>
+  <figure><img loading="lazy" src="img/report-access.jpg" alt="Sample report access control page"><figcaption><b>Detail.</b> What's installed and how it connects.</figcaption></figure>
+  <figure><img loading="lazy" src="img/report-recs.jpg" alt="Sample report recommendations page"><figcaption><b>Recommendations.</b> In priority order.</figcaption></figure>
  </div>
- <div class="gate">
-  <h3>Get the sample report, brochure and price guide</h3>
-  <p style="color:var(--mut);margin:0 0 16px">Leave your details and the download link appears straight away: the full sample report plus the services brochure with our price guide, in one PDF.</p>
-  <form id="gate" novalidate>
-   <label>Name<input name="name" autocomplete="name" required></label>
-   <label>Company<input name="company" autocomplete="organization" required></label>
-   <label>Work email<input name="email" type="email" autocomplete="email" required></label>
-   <input name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-   <button class="btn" type="submit">Get the PDF</button>
-   <p class="privacy">We use your details only to reply. No mailing list. <a href="/privacy/">Privacy policy</a></p>
-   <p id="gate-msg" role="status"></p>
-  </form>
-  <p id="gate-done" tabindex="-1" hidden><b>Thanks.</b> <a class="btn" id="dl-link">Download the sample report, brochure and price guide (PDF)</a></p>
- </div>
- <p style="color:var(--mut);font-size:15px;margin-top:14px">The sample is an example only: the site, people and figures are made up and photos are left out.</p>
+ <p style="color:var(--mut);margin:0">Want the full report? Tick the box in the form below and we'll email it to you.</p>
 </div></section>
 
 <section id="check" class="dark"><div class="wrap">
- <h2>Free one-hour system check<span class="sq"></span></h2>
- <p class="lead">We'll check your access control, alarm and CCTV, whatever the brand, and leave you a short written summary of what we find. No cost and no obligation.</p>
+ <h2>Start with a free one-hour system check<span class="sq"></span></h2>
+ <p class="lead">No cost and no obligation. It's also the easiest way to see how we work before you commit to anything.</p>
  <div class="steps">
-  <div><b>1</b><h3>Get in touch</h3><p>Use the form or email us, or ask for a call back. Tell us the days and times that suit the site.</p></div>
-  <div><b>2</b><h3>One hour on site</h3><p>The recorder and storage, a sample of cameras, doors, the alarm panel and the comms room.</p></div>
-  <div><b>3</b><h3>Written summary</h3><p>What's working, what isn't, and what matters most.</p></div>
-  <div><b>4</b><h3>Your call</h3><p>Fix it yourself, ask us to quote, or leave it there.</p></div>
+  <div><b>1</b><h3>Tell us about the site</h3><p>Use the form or email. Floor plans, a door list or just the address all help.</p></div>
+  <div><b>2</b><h3>One hour on site</h3><p>Recorder and storage, a sample of cameras, doors, the alarm panel and the comms room, whatever the brand.</p></div>
+  <div><b>3</b><h3>A written summary</h3><p>What's working, what isn't and what matters most. Then it's your call: fix it yourself, ask us to quote, or leave it there.</p></div>
  </div>
  <div id="contact" class="contact">
   <div>
    <h3>Book a check or ask a question</h3>
-   <p style="margin:0 0 14px">The technician who quotes your job is the one who does the work. Licensed in Victoria. We look after whatever brand is installed and can install any system, anywhere in Melbourne.</p>
    <p class="big" style="margin:0"><a href="mailto:info@castsystems.com.au?subject=Free%20system%20check">info@castsystems.com.au</a></p>
-   <p style="font-size:15px;margin:6px 0 0">We reply within one business day. Leave a number if you'd rather talk it through on the phone.</p>
+   <p style="font-size:15px;margin:6px 0 0">We reply within one business day. Leave a number if you'd rather we call you.</p>
   </div>
   <form id="book" class="form" novalidate>
    <label>Name<input name="name" autocomplete="name" required></label>
    <label>Company<input name="company" autocomplete="organization" required></label>
    <label>Work email<input name="email" type="email" autocomplete="email" required></label>
    <label>Phone, for a call back (optional)<input name="phone" type="tel" autocomplete="tel"></label>
-   <label>Site suburb<input name="suburb"></label>
-   <label>Best days and times (optional)<input name="times"></label>
-   <label class="wide">What you need<textarea name="message" rows="3" required></textarea></label>
+   <label class="wide">What do you need? Site suburb and best times help.<textarea name="message" rows="3" required></textarea></label>
+   <label class="tick wide"><input type="checkbox" name="sample" value="yes"> Email me the sample report</label>
    <input name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
    <button class="btn" type="submit">Send request</button>
    <p class="privacy">We use your details only to reply. No mailing list. <a href="/privacy/">Privacy policy</a></p>
@@ -297,6 +245,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
  </div>
 </div></section>
 </main>
+<a class="stick" href="#contact">Book a free system check</a>
 
 <footer><div class="wrap">
  <span>© 2026 CAST Systems. Controls, Automation, Security, Telecommunications.</span>
@@ -304,29 +253,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 </div></footer>
 <script>
 {
- // Where form details go once the site is live: a form service URL (e.g. Zoho Forms or Web3Forms). Empty = draft, nothing is sent.
+ // Where form details go once the site is live: a form service URL (Zoho Forms). Empty = draft, nothing is sent.
  const ENDPOINT = "https://forms.zohopublic.com.au/clintcasts1/form/Websiteenquiry/formperma/JfxuSgfEa08D6RufKnx4VZ_K6cblW_riq9yylHc5GYY/htmlRecords/submit";
- const PDF = ["dl", "cast-systems-pack-bb140605.pdf"].join("/");
- const hook = (id, doneId, need, after) => {
-  const f = document.getElementById(id), done = document.getElementById(doneId), msg = f.querySelector("[role=status]");
-  f.addEventListener("submit", async e => {
-   e.preventDefault();
-   const d = Object.fromEntries(new FormData(f));
-   if (d.botcheck) return;
-   const bad = need.filter(k => !(d[k] || "").trim()); if (!/^\S+@\S+\.\S+$/.test(d.email || "")) bad.push("email");
-   f.querySelectorAll("input,textarea").forEach(el => el.removeAttribute("aria-invalid"));
-   if (bad.length) { bad.forEach(k => f.elements[k].setAttribute("aria-invalid", "true")); f.elements[bad[0]].focus(); msg.textContent = "Please fill in your name, company and a work email" + (need.includes("message") ? ", and what you need." : "."); return; }
-   msg.textContent = "";
-   if (ENDPOINT) {
-    try { const z = new FormData(); z.append("zf_referrer_name", "castsystems.com.au"); z.append("zf_redirect_url", ""); z.append("zc_gad", ""); z.append("SingleLine", id === "gate" ? "Sample pack + price guide download" : "Free check or quote request"); const m = { name: "SingleLine1", company: "SingleLine2", email: "Email", phone: "SingleLine3", suburb: "SingleLine4", times: "SingleLine5", message: "MultiLine" }; for (const k in m) z.append(m[k], (d[k] || "").trim()); if (id === "gate") z.set("MultiLine", "Downloaded the sample report, brochure and price guide"); await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: z }); }
-    catch (err) { msg.textContent = "That didn't send. Please email info@castsystems.com.au directly."; return; }
-   }
-   if (after) after();
-   f.hidden = true; done.hidden = false; done.focus();
-  });
- };
- hook("gate", "gate-done", ["name", "company"], () => { document.getElementById("dl-link").href = PDF; });
- hook("book", "book-done", ["name", "company", "message"]);
+ const id = "book";
+ const f = document.getElementById("book"), done = document.getElementById("book-done"), msg = f.querySelector("[role=status]");
+ f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(f));
+  if (d.botcheck) return;
+  const bad = ["name", "company", "message"].filter(k => !(d[k] || "").trim()); if (!/^\S+@\S+\.\S+$/.test(d.email || "")) bad.push("email");
+  f.querySelectorAll("input,textarea").forEach(el => el.removeAttribute("aria-invalid"));
+  if (bad.length) { bad.forEach(k => f.elements[k].setAttribute("aria-invalid", "true")); f.elements[bad[0]].focus(); msg.textContent = "Please fill in your name, company, a work email and what you need."; return; }
+  msg.textContent = "";
+  if (d.sample) d.message = "[Please email the sample report] " + d.message;
+  if (ENDPOINT) {
+   try { const z = new FormData(); z.append("zf_referrer_name", "castsystems.com.au"); z.append("zf_redirect_url", ""); z.append("zc_gad", ""); z.append("SingleLine", id === "gate" ? "Sample pack + price guide download" : "Free check or quote request"); const m = { name: "SingleLine1", company: "SingleLine2", email: "Email", phone: "SingleLine3", suburb: "SingleLine4", times: "SingleLine5", message: "MultiLine" }; for (const k in m) z.append(m[k], (d[k] || "").trim()); if (id === "gate") z.set("MultiLine", "Downloaded the sample report, brochure and price guide"); await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: z }); }
+   catch (err) { msg.textContent = "That didn't send. Please email info@castsystems.com.au directly."; return; }
+  }
+  f.hidden = true; done.hidden = false; done.focus();
+ });
 }
 </script>
 </body>
