@@ -267,7 +267,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   msg.textContent = "";
   if (d.sample) d.message = "[Please email the sample report] " + d.message;
   if (ENDPOINT) {
-   try { const z = new FormData(); z.append("zf_referrer_name", "castsystems.com.au"); z.append("zf_redirect_url", ""); z.append("zc_gad", ""); z.append("SingleLine", id === "gate" ? "Sample pack + price guide download" : "Free check or quote request"); const m = { name: "SingleLine1", company: "SingleLine2", email: "Email", phone: "SingleLine3", suburb: "SingleLine4", times: "SingleLine5", message: "MultiLine" }; for (const k in m) z.append(m[k], (d[k] || "").trim()); if (id === "gate") z.set("MultiLine", "Downloaded the sample report, brochure and price guide"); await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: z }); }
+   try { const z = new FormData(); z.append("zf_referrer_name", "castsystems.com.au"); z.append("zf_redirect_url", ""); z.append("zc_gad", ""); z.append("SingleLine", d.sample ? "Free check or quote request + sample report" : "Free check or quote request"); const m = { name: "SingleLine1", company: "SingleLine2", email: "Email", phone: "SingleLine3", suburb: "SingleLine4", times: "SingleLine5", message: "MultiLine" }; for (const k in m) z.append(m[k], (d[k] || "").trim()); await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: z }); }
    catch (err) { msg.textContent = "That didn't send. Please email info@castsystems.com.au directly."; return; }
   }
   f.hidden = true; done.hidden = false; done.focus();
